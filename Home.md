@@ -37,3 +37,21 @@ As previously mentioned, the two squares to the right act as a trigger and held 
 Finally, this brings us back to the four squares on the left. This time they offset the voltage by a fixed amount via addition instead of multiplying the BPM. In short, this will let us transpose octaves easily, and the default knob positions on Voltage Tracker give us an offset of +1, +2, and +3 Volts. This gives us a nice four octave range to write music in! The base BPM knob will do nothing on this tracker. **When an External Step is used, the BPM multipliers become voltage offsets for octave switching!**
 
 _You are not stuck with using fixed octave spacing. If you use the non integer voltages, you can also generate ranges of micro tones._
+
+## Let's Switch Patterns!
+
+The global Voltage Tracker will let you change the pattern of all the other trackers simultaneously. Just move the pattern knobs in the upper left of the panel. The knob on the far left is the fine pattern selection knob, and the one to the right of it is the coarse pattern knob.
+
+We will now use the fine pattern knob to progress though the 6 patterns I have programmed for this patch.
+
+**Pattern 001:** This pattern is as basic as it can get for demonstration purposes. It shows how the pattern end command works while also demonstrating the different effects the left four squares have on the current note depending on if the tracker has an input attached to its Ext. Step input.
+
+**Pattern 002:** A more fun pattern that shows how the octave switching can be used to make easy arpeggios in the top half of the pattern while the bottom half demonstrates making a swung clock rhythm by putting together BPM multiples in a certain order.
+
+**Pattern 003:** This pattern simply demonstrated how the slide parameter works. Just drop one in when the voltage changes to get a smooth glide between notes. You can also be lazy and just fill in the whole thing with side if you want. The slides will always take the full step to complete. Putting more than one active slide next to each other does not increase the time it takes to slide to the new note.
+
+**Pattern 004:** This is the same as pattern 003, but I have copied and pasted the swing from pattern 2. We will now learn how to copy and paste patterns. First over write the swinging pattern by clicking and dragging down the left most square column. Scroll back to pattern 002, and with the tracker **RUNNING** press the copy button. While the tracker is **RUNNING** we will copy only the pattern of the tracker we press the copy button on. If the tracker was **STOPPED** we would have copied both tracker's patterns, and we do not want that right now. Now go back to pattern 004, and press paste while the tracker is **RUNNING**. We have now moved time data from pattern 002 to pattern 004 without affecting out note data on the right most tracker. **Important** While it may seem odd to have to stop the pattern to copy all Voltage Trackers in a patch, I also had to assume that we may need to copy only one tracker's data. This is why when the trackers are running, you must copy and paste all pattern data one module at a time. I would suggest practicing with copy and paste a bit. You can always undo any accidental damage!
+
+**Pattern 005:** This pattern uses the fact that each quarter note has 8 steps inside of it to do some basic ratcheting effects.
+
+**Pattern 006:** This pattern is the same as the previous one, but the time multiplier is set to 0.5 on the ratcheting notes. This means that all of the notes now have the same timing between triggers. Using clever tricks like this is vital to building long patterns out of the 8 available quarter notes. _Tricks like these also allow for you to leave the 4/4 standard behind for a single pattern while instantly getting back on track when the next pattern starts. **Drive your drumming friends insane!**_
