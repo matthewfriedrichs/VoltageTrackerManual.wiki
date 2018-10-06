@@ -1,6 +1,6 @@
 # How to use an External Clock Source.
 
-It is pretty straight forward, just plug an external clock into the Ext. Clock input between the Ext. Pattern and Ext. Step inputs. You should try to keep the pulses to 8 per quarter note, but any division, multiplication, or swing amount can be used. Experimentation is key here! You can still chain any number of Voltage Trackers via the step output and input. **When you turn off the clock, the tracker will reset after a few seconds, you can adjust this time with the BPM knob. The range is from 0.25 seconds, to 8 seconds.**
+It is pretty straight forward, just plug an external clock into the Ext. Clock input between the Ext. Pattern and Ext. Step inputs. Then just push play on your clock source! You should try to keep the pulses to 8 per quarter note, but any division, multiplication, or swing amount can be used. Experimentation is key here! You can still chain any number of Voltage Trackers via the step output and input. **When you turn off the clock, the tracker will reset after a few seconds, you can adjust this time with the BPM knob. The range is from 0.25 seconds, to 8 seconds.**
 
 **The Note Length knobs will also act as offsets in this mode even with the Global Tracker!**
 
